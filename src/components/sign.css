@@ -1,0 +1,13 @@
+.sig {
+  width: 300ps;
+  height: 70px;
+  background-color: rgb(152, 148, 148);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sig p {
+  font-size: 35px;
+  font-weight: 600;
+  cursor: pointer;
+}

@@ -1,0 +1,87 @@
+.dropdown-main {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(250, 247, 247);
+  /* background-color: blue; */
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.dropdown-main h3 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #000;
+}
+.dropdown-item-body {
+  width: 100%;
+  height: 93%;
+  display: flex;
+}
+.dropdown-item-categories {
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.category-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  &:hover {
+    cursor: pointer;
+  }
+}
+.category-item-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  background-color: rgb(179, 60, 50);
+}
+.category-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: inherit;
+}
+.dropdown-item-products {
+  width: 80%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  /* background-color: green; */
+  overflow-y: scroll;
+}
+.product-item {
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.product-item-image {
+  width: 120%;
+  height: 120px;
+  /* background-color: yellow; */
+}
+.product-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-item p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+}
+.product-item h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+.active {
+  font-size: 20px;
+  font-weight: 600;
+  color: crimson;
+}

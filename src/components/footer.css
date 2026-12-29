@@ -1,0 +1,111 @@
+.footer-holder {
+  width: 100%;
+  height: 40vh;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+}
+.footer-text-holder {
+  width: 95%;
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.first {
+  width: 20%;
+  height: 80%;
+  /* background-color: blue; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+.first img {
+  width: 120px;
+  height: 80px;
+}
+.first p {
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+}
+.whole {
+  width: 200px;
+  height: 70px;
+
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: space-between;
+}
+.whole-holder {
+  width: 30%;
+  height: 70px;
+  /* background-color: blueviolet; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  color: white;
+}
+.second {
+  width: 30%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.second ul li {
+  list-style-type: none;
+  font-size: 18px;
+  color: white;
+  line-height: 30px;
+}
+.second p {
+  font-size: 20px;
+  color: white;
+  font-weight: 600;
+}
+.third {
+  width: 50%;
+  height: 80%;
+  /* background-color: blue; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.third-holder {
+  width: 95%;
+  height: 80px;
+  /* background-color: rgb(46, 165, 42); */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.third h2 {
+  font-size: 35px;
+  font-weight: 600;
+  color: white;
+}
+.third p {
+  font-size: 18px;
+  color: white;
+}
+.third-holder input {
+  width: 70%;
+  height: 50px;
+  padding-left: 10px;
+  border-radius: 16px;
+  border: none;
+  outline: none;
+  font-size: 18px;
+}
+.third-holder button {
+  width: 30%;
+  height: 50px;
+  font-size: 18px;
+  color: white;
+}

@@ -1,0 +1,75 @@
+.login-body {
+  width: 100%;
+  height: 100vh;
+  background-color: #2f2f3c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.verify-form {
+  width: 600px;
+  height: 400px;
+  padding: 20px;
+  background-color: darkgray;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 3px solid #c41a63;
+  gap: 16px;
+}
+
+.verify-form h2 {
+  font-size: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.verify-form p {
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.otp-input {
+  width: 80%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.otp-input input {
+  width: 60px;
+  height: 65px;
+  border: 1px solid rgb(159, 159, 159);
+  outline: none;
+  border-radius: 12px;
+  font-size: 40px;
+  font-weight: 600;
+  color: #000;
+}
+.touch {
+  width: 100%;
+  /* height: 70px; */
+  display: flex;
+  flex-direction: column;
+  line-height: 60px;
+}
+.touch span {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+}
+.touch p {
+  text-align: start;
+  text-decoration: underline;
+  font-size: 18px;
+  font-weight: 500;
+  color: #c41a63;
+  cursor: pointer;
+}
+.touch button {
+  width: 100%;
+  height: 48px;
+  border-radius: 10px;
+  background-color: #c41a63;
+  color: #fdfdfd;
+  font-size: 20px;
+  font-weight: 500;
+  border: none;
+}

@@ -1,0 +1,82 @@
+.down-section {
+  width: 100%;
+  height: 35vh;
+  /* background-color: blueviolet; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.down-section-card {
+  width: 32%;
+  height: 260px;
+  background-color: #34343b;
+  border-radius: 16px;
+  border: 3px solid #fb1883;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card-holder {
+  width: 52%;
+  height: 95%;
+  padding-left: 10px;
+  /* background-color: cornflowerblue; */
+}
+.card-image {
+  width: 45%;
+  height: 95%;
+  /* background-color: rgb(7, 37, 92); */
+  display: flex;
+  justify-content: center;
+}
+.card-image img {
+  width: 260px;
+  height: 247px;
+}
+
+.card-holder h2 {
+  font-size: 38px;
+  color: #fefdfd;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.card-holder p {
+  font-size: 20px;
+  color: #fb1883;
+  font-weight: 600;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.card-holder button {
+  margin-top: 20px;
+  width: 150px;
+  height: 50px;
+  background-color: #fb1883;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #000;
+  border-radius: 16px;
+  border: none;
+}
